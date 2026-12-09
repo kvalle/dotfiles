@@ -63,6 +63,7 @@ brew "anomalyco/tap/opencode"      # AI-powered coding agent for the terminal
 brew "navikt/tap/cplt"             # Kernel-level sandbox for AI agents
 brew "leaf-markdown-viewer"        # Preview Markdown in the terminal
 brew "fileicon"                    # Set custom app icons (scripts/zen/)
+brew "mole"                        # Clean caches and analyze disk usage on macOS (mo)
 
 # ------------------------------------------------------------------------------
 # Casks – Browsers
