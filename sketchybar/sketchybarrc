@@ -75,6 +75,12 @@ sketchybar --add item battery right \
   icon.padding_left=8 icon.padding_right=4 \
   --subscribe battery system_woke power_source_change mouse.entered mouse.exited
 
+sketchybar --add item disk right \
+  --set disk update_freq=60 script="$PLUGIN_DIR/disk.sh" click_script="$PLUGIN_DIR/common/toggle-label.sh" \
+  "${item_bg[@]}" \
+  icon.padding_left=8 icon.padding_right=8 \
+  --subscribe disk system_woke mouse.entered mouse.exited
+
 sketchybar --add item power-metrics.separator right \
   --set power-metrics.separator width=4 icon.drawing=off label.drawing=off
 
@@ -123,5 +129,6 @@ sketchybar --subscribe mem appearance_changed
 sketchybar --subscribe volume appearance_changed
 sketchybar --subscribe wifi appearance_changed
 sketchybar --subscribe bluetooth appearance_changed
+sketchybar --subscribe disk appearance_changed
 
 sketchybar --update

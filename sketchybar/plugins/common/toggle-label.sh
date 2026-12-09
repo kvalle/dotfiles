@@ -2,7 +2,7 @@
 
 # toggle-label.sh — click_script for cpu/mem/battery/volume
 # Toggles label.drawing individually per item and persists state across restarts.
-# Defaults: battery/volume=on (show %), cpu/mem=off (icon only)
+# Defaults: battery/volume=on (show %), cpu/mem/disk=off (icon only)
 
 set -u
 
